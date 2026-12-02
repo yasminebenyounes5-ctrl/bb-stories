@@ -31,3 +31,4 @@ Includes posts scheduled by other conversations when seen in Metricool.
 | 2026-11-30 | EN | Reel (other conversation) | I ran ads, spent money, and got zero results. (MTA turning point: change the target) | yes | Metricool |
 | 2026-12-01 | EN | Carousel (other conversation) | Your patient acquisition system might be missing a layer. (Attract. Qualify. Convert.) | yes | Metricool |
 | 2026-12-02 | FR | Reel (other conversation) | Pourquoi un patient choisirait ton agence plutôt qu'une autre ? (atout différenciant) — rescheduled | yes | Metricool |
+| 2026-12-03 | EN | Reel (other conversation) | “I'm not an expert, so I don't know if this will work.” You don't need to be. | yes | Metricool |
