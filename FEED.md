@@ -35,3 +35,4 @@ Includes posts scheduled by other conversations when seen in Metricool.
 | 2026-12-04 | FR | Reel (other conversation) | Leads oubliés × valeur d'un patient. Fais le calcul. | yes | Metricool |
 | 2026-12-05 | EN | Reel (other conversation) | Your patient pipeline lives in a spreadsheet? Here's what you lose. | yes | Metricool |
 | 2026-12-06 | EN | Reel (other conversation) | 3 agencies and clinics, done for you. Dozens of patients every month. | yes | Metricool |
+| 2026-12-07 | FR | Reel (other conversation) | On ne travaille pas avec tout le monde. (quelques cliniques et agences, gestion de bout en bout) | yes | Metricool |
