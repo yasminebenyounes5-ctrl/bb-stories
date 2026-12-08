@@ -18,3 +18,4 @@
 | 2026-12-04 | Reel | Mexico's "Sello Turismo de Salud" quality seal for health-tourism businesses (Tabasco state tourism, @turismotabasco_) | Instagram | https://www.instagram.com/p/DgQdIDFy3fj/ |
 | 2026-12-07 | Article | India's reconstituted National Medical and Wellness Tourism Promotion Board holds first meeting (5.20 lakh medical FTAs Jan–Oct 2026, above all of 2025) | PIB (Ministry of Tourism, India) | https://pib.gov.in/PressReleasePage.aspx?PRID=2345340 |
 | 2026-12-07 | Reel | MRI prices differ a lot by country, but total cost of travelling for care includes flights, stay, follow-up (travel media @highonlife) | Instagram | https://www.instagram.com/p/DgTcvDWopsW/ |
+| 2026-12-08 | Reel | "Avant de réserver vos facettes, posez ces 3 questions" (devis détaillé : matériau, séances, suivi) — Tunisia patient platform @allo.soin.official | Instagram | https://www.instagram.com/p/DgS2wzgiPlp/ |

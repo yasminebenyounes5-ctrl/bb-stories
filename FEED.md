@@ -37,3 +37,4 @@ Includes posts scheduled by other conversations when seen in Metricool.
 | 2026-12-06 | EN | Reel (other conversation) | 3 agencies and clinics, done for you. Dozens of patients every month. | yes | Metricool |
 | 2026-12-07 | FR | Reel (other conversation) | On ne travaille pas avec tout le monde. (quelques cliniques et agences, gestion de bout en bout) | yes | Metricool |
 | 2026-12-08 | EN | Reel (other conversation) | In 2026, the winning agency isn't the one with the most leads. It's the one that answers best. (where to put AI first) | yes | Metricool |
+| 2026-12-09 | FR | Carousel (other conversation) | Tu ne manques pas de leads, tu les perds avant le rendez-vous. | yes | Metricool |
