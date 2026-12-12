@@ -40,3 +40,4 @@ Includes posts scheduled by other conversations when seen in Metricool.
 | 2026-12-09 | FR | Carousel (other conversation) | Tu ne manques pas de leads, tu les perds avant le rendez-vous. | yes | Metricool |
 | 2026-12-10 | EN | Post | If your sales live in one person's head, you don't have a process (first reply / questions / follow-up) | yes | feed/2026-12-10-en-post-sales-in-one-head/ |
 | 2026-12-11 | FR | Reel | Ton patient est rentré chez lui. Tu ne lui écris plus. Son ami partira ailleurs. (suivi J+7 / J+30) | yes | feed/2026-12-11-fr-reel-apres-le-soin/ |
+| 2026-12-12 | EN | Carousel | Your patient told you everything. Then your team asks again. (lead card: one place / open with what they said / update after every touch) | yes | feed/2026-12-12-en-carousel-lead-card/ |
