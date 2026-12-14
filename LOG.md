@@ -42,3 +42,4 @@
 | 2026-12-11 | EN | News | Dubai · 3,000 people at the Forbes Middle East Medical Tourism & Wellness Summit (Dec 8–9, 120+ speakers) → The talk: from arrival to aftercare. (no CTA) | Mid-East Info (Dec 9) | stories/2026-12-11-en-news-dubai-summit-aftercare.png | editorial |
 | 2026-12-12 | FR | Key question | video — Pourquoi ton dernier lead n’a pas réservé ? → Tu ne sais pas ? Demande-lui. → Sa réponse vaut plus qu’une pub. Écoute avant de relancer. (CTA « STRATEGY ») | — | stories/2026-12-12-fr-question-pourquoi-pas-reserve.mp4 | pop |
 | 2026-12-13 | EN | Quick tip | Ask every lead: “How did you find us?” → Then spend where bookings come from. (CTA DM “STRATEGY”) | — | stories/2026-12-13-en-tip-how-did-you-find-us.png | forest |
+| 2026-12-14 | FR | Myth vs reality | Mythe : « Mon site web vend à ma place. » → Ton site attire. Ta conversation vend. (CTA « STRATEGY ») | — | stories/2026-12-14-fr-mythe-site-web-vend.png | cobalt |
