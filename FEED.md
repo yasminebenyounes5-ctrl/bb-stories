@@ -44,3 +44,4 @@ Includes posts scheduled by other conversations when seen in Metricool.
 | 2026-12-13 | FR | Post | Avant de payer un acompte, ton patient cherche 3 réponses (qui me soigne / ce qui est inclus par écrit / qui j'appelle si ça ne va pas) | yes | feed/2026-12-13-fr-post-acompte-3-reponses/ |
 | 2026-12-14 | EN | Reel | You planned the whole trip. Then: "My sister is coming too." (ask early who travels with the patient) | yes | feed/2026-12-14-en-reel-companion/ |
 | 2026-12-15 | FR | Carousel | Tu envoies le devis. Ton patient disparaît. (le parcourir ensemble / une seule question à la fin / qui d'autre doit le lire) | yes | feed/2026-12-15-fr-carousel-devis-silence/ |
+| 2026-12-16 | EN | Post | A booked call is not a booked patient (right after: ask for medical reports / day before: reminder in their language / 1 hour before: who calls, from which number) | yes | feed/2026-12-16-en-post-no-show-call/ |
