@@ -46,3 +46,4 @@ Includes posts scheduled by other conversations when seen in Metricool.
 | 2026-12-15 | FR | Carousel | Tu envoies le devis. Ton patient disparaît. (le parcourir ensemble / une seule question à la fin / qui d'autre doit le lire) | yes | feed/2026-12-15-fr-carousel-devis-silence/ |
 | 2026-12-16 | EN | Post | A booked call is not a booked patient (right after: ask for medical reports / day before: reminder in their language / 1 hour before: who calls, from which number) | yes | feed/2026-12-16-en-post-no-show-call/ |
 | 2026-12-17 | FR | Reel | Ton patient t'envoie ses radios. « Bien reçu. » Puis 4 jours de silence. (donne-lui une date de réponse) | yes | feed/2026-12-17-fr-reel-radios-silence/ |
+| 2026-12-18 | EN | Carousel | "I found it cheaper somewhere else." (ask what's included / compare both quotes line by line / change the plan, not the price) | yes | feed/2026-12-18-en-carousel-found-cheaper/ |
