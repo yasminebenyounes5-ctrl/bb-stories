@@ -49,3 +49,4 @@ Includes posts scheduled by other conversations when seen in Metricool.
 | 2026-12-18 | EN | Carousel | "I found it cheaper somewhere else." (ask what's included / compare both quotes line by line / change the plan, not the price) | yes | feed/2026-12-18-en-carousel-found-cheaper/ |
 | 2026-12-19 | FR | Post | Ton WhatsApp est plein. Mais qui dois-tu relancer aujourd'hui ? (3 étiquettes : à qualifier / devis envoyé / à relancer) | yes | feed/2026-12-19-fr-post-etiquettes-whatsapp/ |
 | 2026-12-20 | EN | Reel | Your ad says "Blepharoplasty". Your patient says "I always look tired". (sell in your patient's words, not medical terms) | yes | feed/2026-12-20-en-reel-patient-words/ |
+| 2026-12-21 | FR | Carousel | Ton nouveau commercial commence lundi. Tu lui donnes le téléphone. Et c'est tout ? (lire 5 vraies conversations / ce qu'il ne doit jamais promettre / relire ses messages ensemble) | yes | feed/2026-12-21-fr-carousel-nouveau-commercial/ |
