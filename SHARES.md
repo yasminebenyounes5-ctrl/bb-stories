@@ -30,3 +30,4 @@
 | 2026-12-23 | Article | British Residents Made Over 463,000 Medical Trips Abroad in 2025 (ONS: 463,234 visits; Türkiye 203,121, ~44%) | Medical Tourism Watch (Dec 16) | https://medicaltourismwatch.com/britain-outbound-medical-tourism-statistics-2025/ |
 | 2026-12-25 | Article | Vietnam approves medical tourism development plan through 2030 (Decision 2526/QD-TTg; at least 20 internationally certified hospitals by 2030, 5+ public; visa streamlining for patients) | SGGP News (Dec 24) | https://en.sggp.org.vn/vietnam-approves-medical-tourism-development-plan-through-2030-post131851.html |
 | 2026-12-26 | Reel | — skipped: Apify monthly usage hard limit exceeded | — | — |
+| 2026-12-27 | Reel | — skipped: Apify monthly usage hard limit exceeded | — | — |
