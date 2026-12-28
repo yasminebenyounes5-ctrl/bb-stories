@@ -31,3 +31,5 @@
 | 2026-12-25 | Article | Vietnam approves medical tourism development plan through 2030 (Decision 2526/QD-TTg; at least 20 internationally certified hospitals by 2030, 5+ public; visa streamlining for patients) | SGGP News (Dec 24) | https://en.sggp.org.vn/vietnam-approves-medical-tourism-development-plan-through-2030-post131851.html |
 | 2026-12-26 | Reel | — skipped: Apify monthly usage hard limit exceeded | — | — |
 | 2026-12-27 | Reel | — skipped: Apify monthly usage hard limit exceeded | — | — |
+| 2026-12-28 | Article | Medical Tourism Developments in Egypt for Travellers in 2027 (Cabinet approved a National Council for Health Tourism on Dec 17; Tour4Cure platform; 5 priority specialties for 2027) | Travel And Tour World (Dec 20) | https://www.travelandtourworld.com/news/article/medical-tourism-developments-in-egypt-for-travellers-in-2027/ |
+| 2026-12-28 | Reel | — skipped: Apify monthly usage hard limit exceeded | — | — |
