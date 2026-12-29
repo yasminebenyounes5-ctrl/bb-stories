@@ -33,3 +33,4 @@
 | 2026-12-27 | Reel | — skipped: Apify monthly usage hard limit exceeded | — | — |
 | 2026-12-28 | Article | Medical Tourism Developments in Egypt for Travellers in 2027 (Cabinet approved a National Council for Health Tourism on Dec 17; Tour4Cure platform; 5 priority specialties for 2027) | Travel And Tour World (Dec 20) | https://www.travelandtourworld.com/news/article/medical-tourism-developments-in-egypt-for-travellers-in-2027/ |
 | 2026-12-28 | Reel | — skipped: Apify monthly usage hard limit exceeded | — | — |
+| 2026-12-29 | Reel | — skipped: Apify monthly usage hard limit exceeded | — | — |
