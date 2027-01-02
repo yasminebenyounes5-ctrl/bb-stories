@@ -39,3 +39,4 @@
 | 2026-12-31 | Reel | — skipped: Apify monthly usage hard limit exceeded | — | — |
 | 2027-01-01 | Article | Hanoi taps medical tourism as it chases 10.2 mln foreign visitors in 2027 (5 medical facilities + 5 travel firms sign cooperation deals on Dec 30; high-tech medical + wellness products) | VietnamPlus (Dec 30) | https://en.vietnamplus.vn/hanoi-taps-medical-tourism-as-it-chases-102-mln-foreign-visitors-in-2027-post358118.vnp |
 | 2027-01-01 | Reel | — skipped: Apify monthly usage hard limit exceeded | — | — |
+| 2027-01-02 | Reel | — skipped: no eligible Reel in the last 10 days (only recent ones: a China facilitator ad @yanny.chinahealth, a consultant selling to agencies @onceuponachaos) | — | — |
